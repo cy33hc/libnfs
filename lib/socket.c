@@ -47,7 +47,7 @@
 #include <poll.h>
 #endif
 
-#if defined(HAVE_SYS_UIO_H) || (defined(__APPLE__) && defined(__MACH__))
+#if defined(HAVE_SYS_UIO_H) || (defined(__APPLE__) && defined(__MACH__)) || defined(__PS5__)
 #include <sys/uio.h>
 #endif
 
@@ -104,7 +104,7 @@
 #endif
 
 #ifndef MSG_NOSIGNAL
-#if (defined(__APPLE__) && defined(__MACH__)) || defined(PS2_EE)
+#if (defined(__APPLE__) && defined(__MACH__)) || defined(PS2_EE) || defined(__PS4__)
 #define MSG_NOSIGNAL 0
 #endif
 #endif
@@ -222,6 +222,13 @@ set_tcp_sockopt(int sockfd, int optname, int value)
 static int
 set_keepalive(struct rpc_context *rpc, int sockfd)
 {
+#if defined(__PS4__)
+	/* The PS4 socket layer does not implement SO_KEEPALIVE. Keepalive is
+	 * only an optimization; do not fail the NFS mount for it. */
+	(void)rpc;
+	(void)sockfd;
+	return 0;
+#endif
 #ifdef SO_KEEPALIVE
 	const int enable_keepalive = 1;
 
@@ -2283,7 +2290,7 @@ rpc_connect_sockaddr_async(struct rpc_context *rpc)
 	}
 #endif /* HAVE_RDMA */
 
-	switch (s->ss_family) {
+	switch (rpc->s_family) {
 	case AF_INET:
 		socksize = sizeof(struct sockaddr_in);
 		rpc->fd = create_socket(AF_INET, SOCK_STREAM, IPPROTO_TCP);
@@ -2321,7 +2328,7 @@ rpc_connect_sockaddr_async(struct rpc_context *rpc)
 #endif
 		break;
 	default:
-		rpc_set_error(rpc, "Can not handle AF_FAMILY:%d", s->ss_family);
+		rpc_set_error(rpc, "Can not handle AF_FAMILY:%d", rpc->s_family);
 		return -1;
 	}
 
@@ -2400,7 +2407,7 @@ rpc_connect_sockaddr_async(struct rpc_context *rpc)
 			if (!getservbyport(port, "tcp")) {
 				memset(&ss, 0, sizeof(ss));
 
-				switch (s->ss_family) {
+				switch (rpc->s_family) {
 				case AF_INET:
 					sin->sin_port = port;
 					sin->sin_family = AF_INET;
@@ -2413,7 +2420,7 @@ rpc_connect_sockaddr_async(struct rpc_context *rpc)
 				case AF_INET6:
 					sin6->sin6_port = port;
 					sin6->sin6_family = AF_INET6;
-#ifdef HAVE_SOCKADDR_LEN
+#if defined(HAVE_SOCKADDR_LEN) && !defined(__PS4__)
 					sin6->sin6_len =
                                                 sizeof(struct sockaddr_in6);
 #endif
@@ -2434,6 +2441,11 @@ rpc_connect_sockaddr_async(struct rpc_context *rpc)
 
 	rpc->is_nonblocking = !set_nonblocking(rpc->fd);
 	set_nolinger(rpc->fd);
+#if defined(__PS4__) || defined(__PS5__)
+	int size = 1048576;
+	setsockopt(rpc->fd, SOL_SOCKET, SO_SNDBUF, &size, sizeof(size));
+	setsockopt(rpc->fd, SOL_SOCKET, SO_RCVBUF, &size, sizeof(size));
+#endif
 
 #ifdef HAVE_NETINET_TCP_H
 	/*
@@ -2463,6 +2475,13 @@ rpc_set_sockaddr(struct rpc_context *rpc, const char *server, int port)
 {
 	struct addrinfo *ai = NULL;
 	int err, i;
+#if defined(__PS4__)
+	struct addrinfo hints;
+
+	memset(&hints, 0, sizeof(hints));
+	hints.ai_family = AF_INET;
+	hints.ai_socktype = SOCK_STREAM;
+#endif
 
 	/*
 	 * A resolver hiccup should not tear the mount down, so retry a
@@ -2482,7 +2501,11 @@ rpc_set_sockaddr(struct rpc_context *rpc, const char *server, int port)
 			}
 #endif
 		}
+#if defined(__PS4__)
+		err = getaddrinfo(server, NULL, &hints, &ai);
+#else
 		err = getaddrinfo(server, NULL, NULL, &ai);
+#endif
 #ifdef EAI_AGAIN
 		/* Only a transient failure is worth another try. */
 		if (err != EAI_AGAIN)
@@ -2499,6 +2522,7 @@ rpc_set_sockaddr(struct rpc_context *rpc, const char *server, int port)
 		return -1;
  	}
 
+	rpc->s_family = ai->ai_family;
 	switch (ai->ai_family) {
 	case AF_INET:
 		if (rpc->resolve_server &&
@@ -2532,12 +2556,16 @@ rpc_set_sockaddr(struct rpc_context *rpc, const char *server, int port)
 		((struct sockaddr_in6 *)&rpc->s)->sin6_port = htons(port);
 		((struct sockaddr_in6 *)&rpc->s)->sin6_addr =
                         ((struct sockaddr_in6 *)(void *)(ai->ai_addr))->sin6_addr;
-#ifdef HAVE_SOCKADDR_LEN
+#if defined(HAVE_SOCKADDR_LEN) && !defined(__PS4__)
 		((struct sockaddr_in6 *)&rpc->s)->sin6_len =
                         sizeof(struct sockaddr_in6);
 #endif
 		break;
 #endif
+	default:
+		rpc_set_error(rpc, "Can not handle AF_FAMILY:%d", ai->ai_family);
+		freeaddrinfo(ai);
+		return -1;
 	}
 	freeaddrinfo(ai);
 

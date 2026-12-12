@@ -358,6 +358,7 @@ struct nfs4_slot {
 struct rpc_context {
 	uint32_t magic;
 	int fd;
+	int s_family; /* address family for the sockaddr in rpc->s */
         int socket_disabled; /* Do not allow read/write to the socket */
 	int old_fd;
 	int reconnect_write_fd; /* Keeps the parked reconnect pipe idle. */

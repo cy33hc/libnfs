@@ -223,7 +223,7 @@ struct rpc_context *rpc_init_context(void)
 	rpc->fd = -1;
 	rpc->reconnect_write_fd = -1;
 	rpc->tcp_syncnt = RPC_PARAM_UNDEFINED;
-#if defined(WIN32) || defined(ANDROID) || defined(PS3_PPU)
+#if defined(WIN32) || defined(ANDROID) || defined(PS3_PPU) || defined(__PS4__)
 	rpc->uid = 65534;
 	rpc->gid = 65534;
 #else

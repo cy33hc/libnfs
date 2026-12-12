@@ -933,7 +933,7 @@ int libnfs_authgss_gen_creds(struct rpc_context *rpc, ZDR *zdr, int level)
 
 struct AUTH *libnfs_authunix_create_default(void)
 {
-#if defined(WIN32) || defined(PS3_PPU)
+#if defined(WIN32) || defined(PS3_PPU) || defined(__PS4__)
 	return libnfs_authunix_create("libnfs", 65534, 65534, 0, NULL);
 #else
 	return libnfs_authunix_create("libnfs", getuid(), getgid(), 0, NULL);
