@@ -1,0 +1,31 @@
+lib/CMakeFiles/nfs.dir/multithreading.c.obj: \
+  /home/cyee/ps4projects/libnfs/lib/multithreading.c \
+  /home/cyee/ps4projects/libnfs/build-ps4new/config.h \
+  /opt/pacbrew/ps4/openorbis/include/poll.h \
+  /opt/pacbrew/ps4/openorbis/include/features.h \
+  /opt/pacbrew/ps4/openorbis/include/bits/poll.h \
+  /opt/pacbrew/ps4/openorbis/include/bits/alltypes.h \
+  /opt/pacbrew/ps4/openorbis/include/sys/time.h \
+  /opt/pacbrew/ps4/openorbis/include/sys/select.h \
+  /opt/pacbrew/ps4/openorbis/include/errno.h \
+  /opt/pacbrew/ps4/openorbis/include/bits/errno.h \
+  /opt/pacbrew/ps4/openorbis/include/string.h \
+  /opt/pacbrew/ps4/openorbis/include/strings.h \
+  /home/cyee/ps4projects/libnfs/include/nfsc/libnfs.h \
+  /opt/pacbrew/ps4/openorbis/include/stddef.h \
+  /opt/pacbrew/ps4/openorbis/include/stdint.h \
+  /opt/pacbrew/ps4/openorbis/include/bits/stdint.h \
+  /home/cyee/ps4projects/libnfs/include/nfsc/libnfs-raw.h \
+  /opt/pacbrew/ps4/openorbis/include/sys/uio.h \
+  /home/cyee/ps4projects/libnfs/include/nfsc/libnfs-zdr.h \
+  /opt/pacbrew/ps4/openorbis/include/stdio.h \
+  /opt/pacbrew/ps4/openorbis/include/assert.h \
+  /opt/pacbrew/ps4/openorbis/include/sys/types.h \
+  /opt/pacbrew/ps4/openorbis/include/endian.h \
+  /home/cyee/ps4projects/libnfs/include/libnfs-private.h \
+  /opt/pacbrew/ps4/openorbis/include/sys/socket.h \
+  /opt/pacbrew/ps4/openorbis/include/bits/socket.h \
+  /opt/pacbrew/ps4/openorbis/include/net/if.h \
+  /home/cyee/ps4projects/libnfs/include/libnfs-multithreading.h \
+  /home/cyee/ps4projects/libnfs/include/../nfs/libnfs-raw-nfs.h \
+  /home/cyee/ps4projects/libnfs/include/../nfs4/libnfs-raw-nfs4.h

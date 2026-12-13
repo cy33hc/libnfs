@@ -1,0 +1,36 @@
+lib/CMakeFiles/nfs.dir/libnfs-zdr.c.obj: \
+  /home/cyee/ps4projects/libnfs/lib/libnfs-zdr.c \
+  /home/cyee/ps4projects/libnfs/build-ps4new/config.h \
+  /opt/pacbrew/ps4/openorbis/include/arpa/inet.h \
+  /opt/pacbrew/ps4/openorbis/include/features.h \
+  /opt/pacbrew/ps4/openorbis/include/netinet/in.h \
+  /opt/pacbrew/ps4/openorbis/include/inttypes.h \
+  /opt/pacbrew/ps4/openorbis/include/stdint.h \
+  /opt/pacbrew/ps4/openorbis/include/bits/alltypes.h \
+  /opt/pacbrew/ps4/openorbis/include/bits/stdint.h \
+  /opt/pacbrew/ps4/openorbis/include/sys/socket.h \
+  /opt/pacbrew/ps4/openorbis/include/bits/socket.h \
+  /opt/pacbrew/ps4/openorbis/include/unistd.h \
+  /opt/pacbrew/ps4/openorbis/include/bits/posix.h \
+  /opt/pacbrew/ps4/openorbis/include/stddef.h \
+  /opt/pacbrew/ps4/openorbis/include/stdlib.h \
+  /opt/pacbrew/ps4/openorbis/include/alloca.h \
+  /opt/pacbrew/ps4/openorbis/include/string.h \
+  /opt/pacbrew/ps4/openorbis/include/strings.h \
+  /opt/pacbrew/ps4/openorbis/include/time.h \
+  /home/cyee/ps4projects/libnfs/include/nfsc/libnfs-zdr.h \
+  /opt/pacbrew/ps4/openorbis/include/stdio.h \
+  /opt/pacbrew/ps4/openorbis/include/assert.h \
+  /opt/pacbrew/ps4/openorbis/include/sys/types.h \
+  /opt/pacbrew/ps4/openorbis/include/endian.h \
+  /opt/pacbrew/ps4/openorbis/include/sys/select.h \
+  /home/cyee/ps4projects/libnfs/include/nfsc/libnfs.h \
+  /opt/pacbrew/ps4/openorbis/include/sys/time.h \
+  /home/cyee/ps4projects/libnfs/include/nfsc/libnfs-raw.h \
+  /opt/pacbrew/ps4/openorbis/include/sys/uio.h \
+  /home/cyee/ps4projects/libnfs/include/libnfs-private.h \
+  /opt/pacbrew/ps4/openorbis/include/net/if.h \
+  /home/cyee/ps4projects/libnfs/include/libnfs-multithreading.h \
+  /home/cyee/ps4projects/libnfs/include/../nfs/libnfs-raw-nfs.h \
+  /home/cyee/ps4projects/libnfs/include/../nfs4/libnfs-raw-nfs4.h \
+  /home/cyee/ps4projects/libnfs/nfs4/libnfs-raw-nfs4.h

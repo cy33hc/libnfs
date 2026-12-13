@@ -1,0 +1,16 @@
+/opt/pacbrew/ps4/openorbis/usr/lib/libnfs.a
+/opt/pacbrew/ps4/openorbis/usr/lib/cmake/libnfs/libnfs-config.cmake
+/opt/pacbrew/ps4/openorbis/usr/lib/cmake/libnfs/libnfs-config-noconfig.cmake
+/opt/pacbrew/ps4/openorbis/usr/lib/cmake/libnfs/FindNFS.cmake
+/opt/pacbrew/ps4/openorbis/usr/lib/cmake/libnfs/libnfs-config-version.cmake
+/opt/pacbrew/ps4/openorbis/usr/lib/pkgconfig/libnfs.pc
+/opt/pacbrew/ps4/openorbis/usr/include/nfsc/libnfs-raw.h
+/opt/pacbrew/ps4/openorbis/usr/include/nfsc/libnfs-zdr.h
+/opt/pacbrew/ps4/openorbis/usr/include/nfsc/libnfs.h
+/opt/pacbrew/ps4/openorbis/usr/include/nfsc/libnfs-raw-mount.h
+/opt/pacbrew/ps4/openorbis/usr/include/nfsc/libnfs-raw-nfs.h
+/opt/pacbrew/ps4/openorbis/usr/include/nfsc/libnfs-raw-nfs4.h
+/opt/pacbrew/ps4/openorbis/usr/include/nfsc/libnfs-raw-nlm.h
+/opt/pacbrew/ps4/openorbis/usr/include/nfsc/libnfs-raw-nsm.h
+/opt/pacbrew/ps4/openorbis/usr/include/nfsc/libnfs-raw-portmap.h
+/opt/pacbrew/ps4/openorbis/usr/include/nfsc/libnfs-raw-rquota.h

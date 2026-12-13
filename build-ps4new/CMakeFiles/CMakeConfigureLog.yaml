@@ -1,0 +1,1800 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:228 (message)"
+      - "CMakeLists.txt:32 (project)"
+    message: |
+      The target system is: Generic - 12 - x86_64
+      The host system is: Linux - 7.0.0-44-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:32 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+      Compiler: /opt/pacbrew/ps4/openorbis/bin/clang 
+      Build flags: --target=x86_64-pc-freebsd12-elf;-D__PS4__;-D__OPENORBIS__;-D__ORBIS__;-DPS4;-D__BSD_VISIBLE;-D_BSD_SOURCE;-O2;-fPIC;-funwind-tables;-isysroot;/opt/pacbrew/ps4/openorbis;-isystem;/opt/pacbrew/ps4/openorbis/include;-I/opt/pacbrew/ps4/openorbis/usr/include
+      Id flags:  
+      
+      The output was:
+      1
+      /usr/bin/ld: cannot find crt1.o: No such file or directory
+      /usr/bin/ld: cannot find crti.o: No such file or directory
+      /usr/bin/ld: cannot find crtbegin.o: No such file or directory
+      /usr/bin/ld: cannot find -lgcc: No such file or directory
+      /usr/bin/ld: cannot find -lgcc_s: No such file or directory
+      clang-12: error: linker command failed with exit code 1 (use -v to see invocation)
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:32 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /opt/pacbrew/ps4/openorbis/bin/clang 
+      Build flags: --target=x86_64-pc-freebsd12-elf;-D__PS4__;-D__OPENORBIS__;-D__ORBIS__;-DPS4;-D__BSD_VISIBLE;-D_BSD_SOURCE;-O2;-fPIC;-funwind-tables;-isysroot;/opt/pacbrew/ps4/openorbis;-isystem;/opt/pacbrew/ps4/openorbis/include;-I/opt/pacbrew/ps4/openorbis/usr/include
+      Id flags: -c 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+      
+      The C compiler identification is Clang, found in:
+        /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/3.28.3/CompilerIdC/CMakeCCompilerId.o
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:32 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-HSXLDF"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-HSXLDF"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-HSXLDF'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0cba2/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0cba2.dir/build.make CMakeFiles/cmTC_0cba2.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-HSXLDF'
+        Building C object CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE   -v -MD -MT CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj -MF CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj.d -o CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        clang version 12.0.1 (https://github.com/PacBrew/ps4-openorbis.git 16f27e38760ea21eaf1187d0edbf4342c4a44021)
+        Target: x86_64-pc-freebsd12-elf
+        Thread model: posix
+        InstalledDir: /opt/pacbrew/ps4/openorbis/bin
+        Found CUDA installation: /usr/local/cuda, version 11.0
+         (in-process)
+         "/opt/pacbrew/ps4/openorbis/bin/clang-12" -cc1 -triple x86_64-pc-freebsd12-elf -emit-obj --mrelax-relocations -disable-free -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -fno-rounding-math -mconstructor-aliases -munwind-tables -target-cpu x86-64 -tune-cpu generic -fno-split-dwarf-inlining -debugger-tuning=gdb -v -resource-dir /opt/pacbrew/ps4/openorbis/lib/clang/12.0.1 -dependency-file CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj.d -MT CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj -sys-header-deps -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -D __PS4__ -D __OPENORBIS__ -D __ORBIS__ -D PS4 -D __BSD_VISIBLE -D _BSD_SOURCE -I /opt/pacbrew/ps4/openorbis/usr/include -D __PS4__ -D __OPENORBIS__ -D __ORBIS__ -D PS4 -D __BSD_VISIBLE -D _BSD_SOURCE -I /opt/pacbrew/ps4/openorbis/usr/include -O2 -fdebug-compilation-dir /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-HSXLDF -ferror-limit 19 -fgnuc-version=4.2.1 -vectorize-loops -vectorize-slp -faddrsig -o CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj -x c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        clang -cc1 version 12.0.1 based upon LLVM 12.0.1 default target x86_64-unknown-linux-gnu
+        ignoring duplicate directory "/opt/pacbrew/ps4/openorbis/usr/include"
+        ignoring duplicate directory "/opt/pacbrew/ps4/openorbis/include"
+        ignoring duplicate directory "/opt/pacbrew/ps4/openorbis/usr/include"
+          as it is a non-system directory that duplicates a system directory
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/pacbrew/ps4/openorbis/include
+         /opt/pacbrew/ps4/openorbis/lib/clang/12.0.1/include
+         /opt/pacbrew/ps4/openorbis/usr/include
+        End of search list.
+        Linking C executable cmTC_0cba2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0cba2.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_0cba2 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib -v   --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        LLD 12.0.1 (https://github.com/PacBrew/ps4-openorbis.git 16f27e38760ea21eaf1187d0edbf4342c4a44021) (compatible with GNU linkers)
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-HSXLDF'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:32 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/pacbrew/ps4/openorbis/include]
+          add: [/opt/pacbrew/ps4/openorbis/lib/clang/12.0.1/include]
+          add: [/opt/pacbrew/ps4/openorbis/usr/include]
+        end of search list found
+        collapse include dir [/opt/pacbrew/ps4/openorbis/include] ==> [/opt/pacbrew/ps4/openorbis/include]
+        collapse include dir [/opt/pacbrew/ps4/openorbis/lib/clang/12.0.1/include] ==> [/opt/pacbrew/ps4/openorbis/lib/clang/12.0.1/include]
+        collapse include dir [/opt/pacbrew/ps4/openorbis/usr/include] ==> [/opt/pacbrew/ps4/openorbis/usr/include]
+        implicit include dirs: [/opt/pacbrew/ps4/openorbis/include;/opt/pacbrew/ps4/openorbis/lib/clang/12.0.1/include;/opt/pacbrew/ps4/openorbis/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:32 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld\\.lld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-HSXLDF']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0cba2/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_0cba2.dir/build.make CMakeFiles/cmTC_0cba2.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-HSXLDF']
+        ignore line: [Building C object CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [/opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE   -v -MD -MT CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj -MF CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj.d -o CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [clang version 12.0.1 (https://github.com/PacBrew/ps4-openorbis.git 16f27e38760ea21eaf1187d0edbf4342c4a44021)]
+        ignore line: [Target: x86_64-pc-freebsd12-elf]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /opt/pacbrew/ps4/openorbis/bin]
+        ignore line: [Found CUDA installation: /usr/local/cuda  version 11.0]
+        ignore line: [ (in-process)]
+        ignore line: [ "/opt/pacbrew/ps4/openorbis/bin/clang-12" -cc1 -triple x86_64-pc-freebsd12-elf -emit-obj --mrelax-relocations -disable-free -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=all -fno-rounding-math -mconstructor-aliases -munwind-tables -target-cpu x86-64 -tune-cpu generic -fno-split-dwarf-inlining -debugger-tuning=gdb -v -resource-dir /opt/pacbrew/ps4/openorbis/lib/clang/12.0.1 -dependency-file CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj.d -MT CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj -sys-header-deps -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -D __PS4__ -D __OPENORBIS__ -D __ORBIS__ -D PS4 -D __BSD_VISIBLE -D _BSD_SOURCE -I /opt/pacbrew/ps4/openorbis/usr/include -D __PS4__ -D __OPENORBIS__ -D __ORBIS__ -D PS4 -D __BSD_VISIBLE -D _BSD_SOURCE -I /opt/pacbrew/ps4/openorbis/usr/include -O2 -fdebug-compilation-dir /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-HSXLDF -ferror-limit 19 -fgnuc-version=4.2.1 -vectorize-loops -vectorize-slp -faddrsig -o CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj -x c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [clang -cc1 version 12.0.1 based upon LLVM 12.0.1 default target x86_64-unknown-linux-gnu]
+        ignore line: [ignoring duplicate directory "/opt/pacbrew/ps4/openorbis/usr/include"]
+        ignore line: [ignoring duplicate directory "/opt/pacbrew/ps4/openorbis/include"]
+        ignore line: [ignoring duplicate directory "/opt/pacbrew/ps4/openorbis/usr/include"]
+        ignore line: [  as it is a non-system directory that duplicates a system directory]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/pacbrew/ps4/openorbis/include]
+        ignore line: [ /opt/pacbrew/ps4/openorbis/lib/clang/12.0.1/include]
+        ignore line: [ /opt/pacbrew/ps4/openorbis/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Linking C executable cmTC_0cba2]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0cba2.dir/link.txt --verbose=1]
+        link line: [/opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_0cba2 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib -v   --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group]
+          arg [/opt/pacbrew/ps4/openorbis/bin/ld.lld] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_0cba2] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-pie] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [--script] ==> ignore
+          arg [/opt/pacbrew/ps4/openorbis/link.x] ==> ignore
+          arg [-L/opt/pacbrew/ps4/openorbis/lib] ==> dir [/opt/pacbrew/ps4/openorbis/lib]
+          arg [-L/opt/pacbrew/ps4/openorbis/usr/lib] ==> dir [/opt/pacbrew/ps4/openorbis/usr/lib]
+          arg [-v] ==> ignore
+          arg [--start-group] ==> ignore
+          arg [/opt/pacbrew/ps4/openorbis/lib/crt1.o] ==> obj [/opt/pacbrew/ps4/openorbis/lib/crt1.o]
+          arg [/opt/pacbrew/ps4/openorbis/lib/crti.o] ==> obj [/opt/pacbrew/ps4/openorbis/lib/crti.o]
+          arg [CMakeFiles/cmTC_0cba2.dir/CMakeCCompilerABI.c.obj] ==> ignore
+          arg [-lkernel] ==> lib [kernel]
+          arg [-lc] ==> lib [c]
+          arg [-lclang_rt.builtins-x86_64] ==> lib [clang_rt.builtins-x86_64]
+          arg [-lSceLibcInternal] ==> lib [SceLibcInternal]
+          arg [/opt/pacbrew/ps4/openorbis/lib/crtn.o] ==> obj [/opt/pacbrew/ps4/openorbis/lib/crtn.o]
+          arg [--end-group] ==> ignore
+        collapse library dir [/opt/pacbrew/ps4/openorbis/lib] ==> [/opt/pacbrew/ps4/openorbis/lib]
+        collapse library dir [/opt/pacbrew/ps4/openorbis/usr/lib] ==> [/opt/pacbrew/ps4/openorbis/usr/lib]
+        implicit libs: [kernel;c;clang_rt.builtins-x86_64;SceLibcInternal]
+        implicit objs: [/opt/pacbrew/ps4/openorbis/lib/crt1.o;/opt/pacbrew/ps4/openorbis/lib/crti.o;/opt/pacbrew/ps4/openorbis/lib/crtn.o]
+        implicit dirs: [/opt/pacbrew/ps4/openorbis/lib;/opt/pacbrew/ps4/openorbis/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:3 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for arpa/inet.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-E3fvcg"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-E3fvcg"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_ARPA_INET_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-E3fvcg'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5f9a9/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5f9a9.dir/build.make CMakeFiles/cmTC_5f9a9.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-E3fvcg'
+        Building C object CMakeFiles/cmTC_5f9a9.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_5f9a9.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_5f9a9.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_5f9a9.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-E3fvcg/CheckIncludeFile.c
+        Linking C executable cmTC_5f9a9
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5f9a9.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_5f9a9 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_5f9a9.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-E3fvcg'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:4 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for dispatch/dispatch.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ENTMeR"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ENTMeR"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_DISPATCH_DISPATCH_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ENTMeR'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ad12b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ad12b.dir/build.make CMakeFiles/cmTC_ad12b.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ENTMeR'
+        Building C object CMakeFiles/cmTC_ad12b.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_ad12b.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_ad12b.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_ad12b.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ENTMeR/CheckIncludeFile.c
+        /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ENTMeR/CheckIncludeFile.c:1:10: fatal error: 'dispatch/dispatch.h' file not found
+        #include <dispatch/dispatch.h>
+                 ^~~~~~~~~~~~~~~~~~~~~
+        1 error generated.
+        gmake[1]: *** [CMakeFiles/cmTC_ad12b.dir/build.make:79: CMakeFiles/cmTC_ad12b.dir/CheckIncludeFile.c.obj] Error 1
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ENTMeR'
+        gmake: *** [Makefile:127: cmTC_ad12b/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:5 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for dlfcn.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KiSiHu"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KiSiHu"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_DLFCN_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KiSiHu'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b325d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b325d.dir/build.make CMakeFiles/cmTC_b325d.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KiSiHu'
+        Building C object CMakeFiles/cmTC_b325d.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_b325d.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_b325d.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_b325d.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KiSiHu/CheckIncludeFile.c
+        Linking C executable cmTC_b325d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b325d.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_b325d -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_b325d.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KiSiHu'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:6 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for fuse.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-q5HLre"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-q5HLre"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_FUSE_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-q5HLre'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_da7ed/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_da7ed.dir/build.make CMakeFiles/cmTC_da7ed.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-q5HLre'
+        Building C object CMakeFiles/cmTC_da7ed.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_da7ed.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_da7ed.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_da7ed.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-q5HLre/CheckIncludeFile.c
+        /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-q5HLre/CheckIncludeFile.c:1:10: fatal error: 'fuse.h' file not found
+        #include <fuse.h>
+                 ^~~~~~~~
+        1 error generated.
+        gmake[1]: *** [CMakeFiles/cmTC_da7ed.dir/build.make:79: CMakeFiles/cmTC_da7ed.dir/CheckIncludeFile.c.obj] Error 1
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-q5HLre'
+        gmake: *** [Makefile:127: cmTC_da7ed/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:7 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for inttypes.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-c59afA"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-c59afA"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_INTTYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-c59afA'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_42195/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_42195.dir/build.make CMakeFiles/cmTC_42195.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-c59afA'
+        Building C object CMakeFiles/cmTC_42195.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_42195.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_42195.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_42195.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-c59afA/CheckIncludeFile.c
+        Linking C executable cmTC_42195
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_42195.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_42195 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_42195.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-c59afA'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:8 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for memory.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-IzDowX"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-IzDowX"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_MEMORY_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-IzDowX'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_11b22/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_11b22.dir/build.make CMakeFiles/cmTC_11b22.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-IzDowX'
+        Building C object CMakeFiles/cmTC_11b22.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_11b22.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_11b22.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_11b22.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-IzDowX/CheckIncludeFile.c
+        Linking C executable cmTC_11b22
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_11b22.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_11b22 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_11b22.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-IzDowX'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:9 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for netdb.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-z1A4nz"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-z1A4nz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_NETDB_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-z1A4nz'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9d825/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_9d825.dir/build.make CMakeFiles/cmTC_9d825.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-z1A4nz'
+        Building C object CMakeFiles/cmTC_9d825.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_9d825.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_9d825.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_9d825.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-z1A4nz/CheckIncludeFile.c
+        Linking C executable cmTC_9d825
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9d825.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_9d825 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_9d825.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-z1A4nz'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:10 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for netinet/in.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-SdErPd"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-SdErPd"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_NETINET_IN_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-SdErPd'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c4a95/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c4a95.dir/build.make CMakeFiles/cmTC_c4a95.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-SdErPd'
+        Building C object CMakeFiles/cmTC_c4a95.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_c4a95.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_c4a95.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_c4a95.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-SdErPd/CheckIncludeFile.c
+        Linking C executable cmTC_c4a95
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c4a95.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_c4a95 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_c4a95.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-SdErPd'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:11 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for netinet/tcp.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-H8aJz0"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-H8aJz0"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_NETINET_TCP_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-H8aJz0'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_371f7/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_371f7.dir/build.make CMakeFiles/cmTC_371f7.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-H8aJz0'
+        Building C object CMakeFiles/cmTC_371f7.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_371f7.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_371f7.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_371f7.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-H8aJz0/CheckIncludeFile.c
+        Linking C executable cmTC_371f7
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_371f7.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_371f7 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_371f7.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-H8aJz0'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:12 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for sys/eventfd.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-vpil02"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-vpil02"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_EVENTFD_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-vpil02'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a5e04/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a5e04.dir/build.make CMakeFiles/cmTC_a5e04.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-vpil02'
+        Building C object CMakeFiles/cmTC_a5e04.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_a5e04.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_a5e04.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_a5e04.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-vpil02/CheckIncludeFile.c
+        Linking C executable cmTC_a5e04
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a5e04.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_a5e04 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_a5e04.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-vpil02'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:13 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for sys/socket.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-4h0Y8Q"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-4h0Y8Q"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_SOCKET_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-4h0Y8Q'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e1a5b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e1a5b.dir/build.make CMakeFiles/cmTC_e1a5b.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-4h0Y8Q'
+        Building C object CMakeFiles/cmTC_e1a5b.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_e1a5b.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_e1a5b.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_e1a5b.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-4h0Y8Q/CheckIncludeFile.c
+        Linking C executable cmTC_e1a5b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e1a5b.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_e1a5b -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_e1a5b.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-4h0Y8Q'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFiles.cmake:132 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:16 (check_include_files)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for include files sys/socket.h, net/if.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-t6vtrL"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-t6vtrL"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_NET_IF_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-t6vtrL'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0d08d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0d08d.dir/build.make CMakeFiles/cmTC_0d08d.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-t6vtrL'
+        Building C object CMakeFiles/cmTC_0d08d.dir/HAVE_NET_IF_H.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_0d08d.dir/HAVE_NET_IF_H.c.obj -MF CMakeFiles/cmTC_0d08d.dir/HAVE_NET_IF_H.c.obj.d -o CMakeFiles/cmTC_0d08d.dir/HAVE_NET_IF_H.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-t6vtrL/HAVE_NET_IF_H.c
+        Linking C executable cmTC_0d08d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0d08d.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_0d08d -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_0d08d.dir/HAVE_NET_IF_H.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-t6vtrL'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:20 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for poll.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-TZ076X"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-TZ076X"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_POLL_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-TZ076X'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_55666/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_55666.dir/build.make CMakeFiles/cmTC_55666.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-TZ076X'
+        Building C object CMakeFiles/cmTC_55666.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_55666.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_55666.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_55666.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-TZ076X/CheckIncludeFile.c
+        Linking C executable cmTC_55666
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_55666.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_55666 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_55666.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-TZ076X'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:21 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for pwd.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-vdc1jV"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-vdc1jV"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_PWD_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-vdc1jV'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d87ae/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d87ae.dir/build.make CMakeFiles/cmTC_d87ae.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-vdc1jV'
+        Building C object CMakeFiles/cmTC_d87ae.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_d87ae.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_d87ae.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_d87ae.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-vdc1jV/CheckIncludeFile.c
+        Linking C executable cmTC_d87ae
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d87ae.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_d87ae -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_d87ae.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-vdc1jV'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:22 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for stdint.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-UL5fMY"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-UL5fMY"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-UL5fMY'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_332c1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_332c1.dir/build.make CMakeFiles/cmTC_332c1.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-UL5fMY'
+        Building C object CMakeFiles/cmTC_332c1.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_332c1.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_332c1.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_332c1.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-UL5fMY/CheckIncludeFile.c
+        Linking C executable cmTC_332c1
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_332c1.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_332c1 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_332c1.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-UL5fMY'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:23 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for stdlib.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-O9qWuz"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-O9qWuz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STDLIB_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-O9qWuz'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8da1d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_8da1d.dir/build.make CMakeFiles/cmTC_8da1d.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-O9qWuz'
+        Building C object CMakeFiles/cmTC_8da1d.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_8da1d.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_8da1d.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_8da1d.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-O9qWuz/CheckIncludeFile.c
+        Linking C executable cmTC_8da1d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8da1d.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_8da1d -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_8da1d.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-O9qWuz'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:24 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for stdatomic.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-wJRngL"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-wJRngL"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STDATOMIC_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-wJRngL'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_84328/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_84328.dir/build.make CMakeFiles/cmTC_84328.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-wJRngL'
+        Building C object CMakeFiles/cmTC_84328.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_84328.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_84328.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_84328.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-wJRngL/CheckIncludeFile.c
+        Linking C executable cmTC_84328
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_84328.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_84328 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_84328.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-wJRngL'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:25 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for strings.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-fiduut"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-fiduut"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STRINGS_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-fiduut'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f48e3/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f48e3.dir/build.make CMakeFiles/cmTC_f48e3.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-fiduut'
+        Building C object CMakeFiles/cmTC_f48e3.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_f48e3.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_f48e3.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_f48e3.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-fiduut/CheckIncludeFile.c
+        Linking C executable cmTC_f48e3
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f48e3.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_f48e3 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_f48e3.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-fiduut'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:26 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for string.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8S3cqn"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8S3cqn"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STRING_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8S3cqn'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6b1ba/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6b1ba.dir/build.make CMakeFiles/cmTC_6b1ba.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8S3cqn'
+        Building C object CMakeFiles/cmTC_6b1ba.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_6b1ba.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_6b1ba.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_6b1ba.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8S3cqn/CheckIncludeFile.c
+        Linking C executable cmTC_6b1ba
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6b1ba.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_6b1ba -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_6b1ba.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8S3cqn'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:27 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for sys/filio.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BK6soQ"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BK6soQ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_FILIO_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BK6soQ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d914a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d914a.dir/build.make CMakeFiles/cmTC_d914a.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BK6soQ'
+        Building C object CMakeFiles/cmTC_d914a.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_d914a.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_d914a.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_d914a.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BK6soQ/CheckIncludeFile.c
+        /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BK6soQ/CheckIncludeFile.c:1:10: fatal error: 'sys/filio.h' file not found
+        #include <sys/filio.h>
+                 ^~~~~~~~~~~~~
+        1 error generated.
+        gmake[1]: *** [CMakeFiles/cmTC_d914a.dir/build.make:79: CMakeFiles/cmTC_d914a.dir/CheckIncludeFile.c.obj] Error 1
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BK6soQ'
+        gmake: *** [Makefile:127: cmTC_d914a/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:28 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for sys/ioctl.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-6ayQ3e"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-6ayQ3e"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_IOCTL_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-6ayQ3e'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f5765/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f5765.dir/build.make CMakeFiles/cmTC_f5765.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-6ayQ3e'
+        Building C object CMakeFiles/cmTC_f5765.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_f5765.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_f5765.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_f5765.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-6ayQ3e/CheckIncludeFile.c
+        Linking C executable cmTC_f5765
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f5765.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_f5765 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_f5765.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-6ayQ3e'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:29 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for sys/statvfs.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-aXnJyl"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-aXnJyl"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_STATVFS_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-aXnJyl'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7c668/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7c668.dir/build.make CMakeFiles/cmTC_7c668.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-aXnJyl'
+        Building C object CMakeFiles/cmTC_7c668.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_7c668.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_7c668.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_7c668.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-aXnJyl/CheckIncludeFile.c
+        Linking C executable cmTC_7c668
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7c668.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_7c668 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_7c668.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-aXnJyl'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:30 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for sys/stat.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-PEDOPW"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-PEDOPW"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_STAT_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-PEDOPW'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5fefb/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5fefb.dir/build.make CMakeFiles/cmTC_5fefb.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-PEDOPW'
+        Building C object CMakeFiles/cmTC_5fefb.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_5fefb.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_5fefb.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_5fefb.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-PEDOPW/CheckIncludeFile.c
+        Linking C executable cmTC_5fefb
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5fefb.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_5fefb -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_5fefb.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-PEDOPW'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:31 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for sys/sysmacros.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ac4PEc"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ac4PEc"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_SYSMACROS_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ac4PEc'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f4108/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f4108.dir/build.make CMakeFiles/cmTC_f4108.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ac4PEc'
+        Building C object CMakeFiles/cmTC_f4108.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_f4108.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_f4108.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_f4108.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ac4PEc/CheckIncludeFile.c
+        Linking C executable cmTC_f4108
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f4108.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_f4108 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_f4108.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ac4PEc'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:32 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for sys/time.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-USkqtg"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-USkqtg"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_TIME_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-USkqtg'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_efac1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_efac1.dir/build.make CMakeFiles/cmTC_efac1.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-USkqtg'
+        Building C object CMakeFiles/cmTC_efac1.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_efac1.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_efac1.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_efac1.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-USkqtg/CheckIncludeFile.c
+        Linking C executable cmTC_efac1
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_efac1.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_efac1 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_efac1.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-USkqtg'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:33 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for sys/types.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-aLPGpn"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-aLPGpn"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-aLPGpn'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_40d0b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_40d0b.dir/build.make CMakeFiles/cmTC_40d0b.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-aLPGpn'
+        Building C object CMakeFiles/cmTC_40d0b.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_40d0b.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_40d0b.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_40d0b.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-aLPGpn/CheckIncludeFile.c
+        Linking C executable cmTC_40d0b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_40d0b.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_40d0b -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_40d0b.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-aLPGpn'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:34 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for sys/uio.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YJ7jmM"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YJ7jmM"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_UIO_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YJ7jmM'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_01880/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_01880.dir/build.make CMakeFiles/cmTC_01880.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YJ7jmM'
+        Building C object CMakeFiles/cmTC_01880.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_01880.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_01880.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_01880.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YJ7jmM/CheckIncludeFile.c
+        Linking C executable cmTC_01880
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_01880.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_01880 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_01880.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YJ7jmM'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:35 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for sys/vfs.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-mhGE7B"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-mhGE7B"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_VFS_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-mhGE7B'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_801dc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_801dc.dir/build.make CMakeFiles/cmTC_801dc.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-mhGE7B'
+        Building C object CMakeFiles/cmTC_801dc.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_801dc.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_801dc.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_801dc.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-mhGE7B/CheckIncludeFile.c
+        Linking C executable cmTC_801dc
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_801dc.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_801dc -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_801dc.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-mhGE7B'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:36 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for unistd.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KLhkQO"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KLhkQO"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_UNISTD_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KLhkQO'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c6b4e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c6b4e.dir/build.make CMakeFiles/cmTC_c6b4e.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KLhkQO'
+        Building C object CMakeFiles/cmTC_c6b4e.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_c6b4e.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_c6b4e.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_c6b4e.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KLhkQO/CheckIncludeFile.c
+        Linking C executable cmTC_c6b4e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c6b4e.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_c6b4e -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_c6b4e.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KLhkQO'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:37 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for utime.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-3nkhcm"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-3nkhcm"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_UTIME_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-3nkhcm'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d333f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d333f.dir/build.make CMakeFiles/cmTC_d333f.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-3nkhcm'
+        Building C object CMakeFiles/cmTC_d333f.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_d333f.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_d333f.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_d333f.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-3nkhcm/CheckIncludeFile.c
+        Linking C executable cmTC_d333f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d333f.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_d333f -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_d333f.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-3nkhcm'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:38 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for signal.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-3qyaFo"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-3qyaFo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SIGNAL_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-3qyaFo'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_09950/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_09950.dir/build.make CMakeFiles/cmTC_09950.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-3qyaFo'
+        Building C object CMakeFiles/cmTC_09950.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_09950.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_09950.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_09950.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-3qyaFo/CheckIncludeFile.c
+        Linking C executable cmTC_09950
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_09950.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_09950 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_09950.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-3qyaFo'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "cmake/ConfigureChecks.cmake:39 (check_include_file)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for sys/utsname.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-83vwe7"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-83vwe7"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_UTSNAME_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-83vwe7'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_33094/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_33094.dir/build.make CMakeFiles/cmTC_33094.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-83vwe7'
+        Building C object CMakeFiles/cmTC_33094.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_33094.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_33094.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_33094.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-83vwe7/CheckIncludeFile.c
+        Linking C executable cmTC_33094
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_33094.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_33094 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_33094.dir/CheckIncludeFile.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-83vwe7'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSourceCompiles.cmake:77 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckStructHasMember.cmake:77 (CHECK_SOURCE_COMPILES)"
+      - "cmake/ConfigureChecks.cmake:42 (check_struct_has_member)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Performing Test HAVE_SOCKADDR_LEN"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KQSQUI"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KQSQUI"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SOCKADDR_LEN"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KQSQUI'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5e586/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5e586.dir/build.make CMakeFiles/cmTC_5e586.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KQSQUI'
+        Building C object CMakeFiles/cmTC_5e586.dir/src.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang -DHAVE_SOCKADDR_LEN  --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_5e586.dir/src.c.obj -MF CMakeFiles/cmTC_5e586.dir/src.c.obj.d -o CMakeFiles/cmTC_5e586.dir/src.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KQSQUI/src.c
+        Linking C executable cmTC_5e586
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5e586.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_5e586 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_5e586.dir/src.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-KQSQUI'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSourceCompiles.cmake:77 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckStructHasMember.cmake:77 (CHECK_SOURCE_COMPILES)"
+      - "cmake/ConfigureChecks.cmake:43 (check_struct_has_member)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Performing Test HAVE_SOCKADDR_STORAGE"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8fW0wc"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8fW0wc"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SOCKADDR_STORAGE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8fW0wc'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3bc27/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3bc27.dir/build.make CMakeFiles/cmTC_3bc27.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8fW0wc'
+        Building C object CMakeFiles/cmTC_3bc27.dir/src.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang -DHAVE_SOCKADDR_STORAGE  --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_3bc27.dir/src.c.obj -MF CMakeFiles/cmTC_3bc27.dir/src.c.obj.d -o CMakeFiles/cmTC_3bc27.dir/src.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8fW0wc/src.c
+        Linking C executable cmTC_3bc27
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3bc27.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_3bc27 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_3bc27.dir/src.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8fW0wc'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSourceCompiles.cmake:77 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckStructHasMember.cmake:77 (CHECK_SOURCE_COMPILES)"
+      - "cmake/ConfigureChecks.cmake:44 (check_struct_has_member)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Performing Test HAVE_STRUCT_STAT_ST_MTIM_TV_NSEC"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-OBji1q"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-OBji1q"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STRUCT_STAT_ST_MTIM_TV_NSEC"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-OBji1q'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b08b4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b08b4.dir/build.make CMakeFiles/cmTC_b08b4.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-OBji1q'
+        Building C object CMakeFiles/cmTC_b08b4.dir/src.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang -DHAVE_STRUCT_STAT_ST_MTIM_TV_NSEC  --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_b08b4.dir/src.c.obj -MF CMakeFiles/cmTC_b08b4.dir/src.c.obj.d -o CMakeFiles/cmTC_b08b4.dir/src.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-OBji1q/src.c
+        Linking C executable cmTC_b08b4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b08b4.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_b08b4 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_b08b4.dir/src.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-OBji1q'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/ConfigureChecks.cmake:47 (check_c_source_compiles)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Performing Test HAVE_SO_BINDTODEVICE"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-EGvSyT"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-EGvSyT"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SO_BINDTODEVICE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-EGvSyT'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cb326/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cb326.dir/build.make CMakeFiles/cmTC_cb326.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-EGvSyT'
+        Building C object CMakeFiles/cmTC_cb326.dir/src.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang -DHAVE_SO_BINDTODEVICE  --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_cb326.dir/src.c.obj -MF CMakeFiles/cmTC_cb326.dir/src.c.obj.d -o CMakeFiles/cmTC_cb326.dir/src.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-EGvSyT/src.c
+        Linking C executable cmTC_cb326
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cb326.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_cb326 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_cb326.dir/src.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-EGvSyT'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/ConfigureChecks.cmake:61 (check_c_source_compiles)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Performing Test HAVE_TALLOC_TEVENT"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-Rc9qsK"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-Rc9qsK"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_TALLOC_TEVENT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-Rc9qsK'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f74ac/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f74ac.dir/build.make CMakeFiles/cmTC_f74ac.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-Rc9qsK'
+        Building C object CMakeFiles/cmTC_f74ac.dir/src.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang -DHAVE_TALLOC_TEVENT  --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_f74ac.dir/src.c.obj -MF CMakeFiles/cmTC_f74ac.dir/src.c.obj.d -o CMakeFiles/cmTC_f74ac.dir/src.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-Rc9qsK/src.c
+        /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-Rc9qsK/src.c:1:10: fatal error: 'talloc.h' file not found
+        #include <talloc.h>
+                 ^~~~~~~~~~
+        1 error generated.
+        gmake[1]: *** [CMakeFiles/cmTC_f74ac.dir/build.make:79: CMakeFiles/cmTC_f74ac.dir/src.c.obj] Error 1
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-Rc9qsK'
+        gmake: *** [Makefile:127: cmTC_f74ac/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/ConfigureChecks.cmake:71 (check_c_source_compiles)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Performing Test HAVE_CLOCK_GETTIME"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-5ALlla"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-5ALlla"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_CLOCK_GETTIME"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-5ALlla'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ffd28/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ffd28.dir/build.make CMakeFiles/cmTC_ffd28.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-5ALlla'
+        Building C object CMakeFiles/cmTC_ffd28.dir/src.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang -DHAVE_CLOCK_GETTIME  --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_ffd28.dir/src.c.obj -MF CMakeFiles/cmTC_ffd28.dir/src.c.obj.d -o CMakeFiles/cmTC_ffd28.dir/src.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-5ALlla/src.c
+        Linking C executable cmTC_ffd28
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ffd28.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_ffd28 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_ffd28.dir/src.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-5ALlla'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/ConfigureChecks.cmake:78 (check_c_source_compiles)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Performing Test HAVE_CLOCK_MONOTONIC"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BmBC1U"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BmBC1U"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_CLOCK_MONOTONIC"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BmBC1U'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_158b9/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_158b9.dir/build.make CMakeFiles/cmTC_158b9.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BmBC1U'
+        Building C object CMakeFiles/cmTC_158b9.dir/src.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang -DHAVE_CLOCK_MONOTONIC  --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_158b9.dir/src.c.obj -MF CMakeFiles/cmTC_158b9.dir/src.c.obj.d -o CMakeFiles/cmTC_158b9.dir/src.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BmBC1U/src.c
+        Linking C executable cmTC_158b9
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_158b9.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_158b9 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_158b9.dir/src.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-BmBC1U'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/ConfigureChecks.cmake:86 (check_c_source_compiles)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Performing Test NO_LFS_REQUIRED"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-owpAKy"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-owpAKy"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "NO_LFS_REQUIRED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-owpAKy'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ec56b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ec56b.dir/build.make CMakeFiles/cmTC_ec56b.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-owpAKy'
+        Building C object CMakeFiles/cmTC_ec56b.dir/src.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang -DNO_LFS_REQUIRED  --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_ec56b.dir/src.c.obj -MF CMakeFiles/cmTC_ec56b.dir/src.c.obj.d -o CMakeFiles/cmTC_ec56b.dir/src.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-owpAKy/src.c
+        Linking C executable cmTC_ec56b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ec56b.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_ec56b -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_ec56b.dir/src.c.obj  -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-owpAKy'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/ConfigureChecks.cmake:102 (check_c_source_compiles)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Performing Test HAVE_GNUTLS_TRANSPORT_IS_KTLS_ENABLED"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-w6CO4y"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-w6CO4y"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_GNUTLS_TRANSPORT_IS_KTLS_ENABLED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-w6CO4y'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cf25d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cf25d.dir/build.make CMakeFiles/cmTC_cf25d.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-w6CO4y'
+        Building C object CMakeFiles/cmTC_cf25d.dir/src.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang -DHAVE_GNUTLS_TRANSPORT_IS_KTLS_ENABLED  --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_cf25d.dir/src.c.obj -MF CMakeFiles/cmTC_cf25d.dir/src.c.obj.d -o CMakeFiles/cmTC_cf25d.dir/src.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-w6CO4y/src.c
+        /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-w6CO4y/src.c:1:10: fatal error: 'gnutls/socket.h' file not found
+        #include <gnutls/socket.h>
+                 ^~~~~~~~~~~~~~~~~
+        1 error generated.
+        gmake[1]: *** [CMakeFiles/cmTC_cf25d.dir/build.make:79: CMakeFiles/cmTC_cf25d.dir/src.c.obj] Error 1
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-w6CO4y'
+        gmake: *** [Makefile:127: cmTC_cf25d/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "cmake/ConfigureChecks.cmake:115 (check_c_source_compiles)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Performing Test HAVE_PTHREAD"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8qrDXX"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8qrDXX"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8qrDXX'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_52792/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_52792.dir/build.make CMakeFiles/cmTC_52792.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8qrDXX'
+        Building C object CMakeFiles/cmTC_52792.dir/src.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang -DHAVE_PTHREAD  --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_52792.dir/src.c.obj -MF CMakeFiles/cmTC_52792.dir/src.c.obj.d -o CMakeFiles/cmTC_52792.dir/src.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8qrDXX/src.c
+        Linking C executable cmTC_52792
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_52792.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_52792 -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_52792.dir/src.c.obj  -lpthread -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-8qrDXX'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "cmake/ConfigureChecks.cmake:154 (check_symbol_exists)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for makedev"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ztucQ7"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ztucQ7"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "MAJOR_IN_MKDEV"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ztucQ7'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_06280/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_06280.dir/build.make CMakeFiles/cmTC_06280.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ztucQ7'
+        Building C object CMakeFiles/cmTC_06280.dir/CheckSymbolExists.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_06280.dir/CheckSymbolExists.c.obj -MF CMakeFiles/cmTC_06280.dir/CheckSymbolExists.c.obj.d -o CMakeFiles/cmTC_06280.dir/CheckSymbolExists.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ztucQ7/CheckSymbolExists.c
+        /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ztucQ7/CheckSymbolExists.c:2:10: fatal error: 'sys/mkdev.h' file not found
+        #include <sys/mkdev.h>
+                 ^~~~~~~~~~~~~
+        1 error generated.
+        gmake[1]: *** [CMakeFiles/cmTC_06280.dir/build.make:79: CMakeFiles/cmTC_06280.dir/CheckSymbolExists.c.obj] Error 1
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-ztucQ7'
+        gmake: *** [Makefile:127: cmTC_06280/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "cmake/ConfigureChecks.cmake:155 (check_symbol_exists)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for makedev"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-jF3jkH"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-jF3jkH"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "MAJOR_IN_SYSMACROS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-jF3jkH'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e33ca/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e33ca.dir/build.make CMakeFiles/cmTC_e33ca.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-jF3jkH'
+        Building C object CMakeFiles/cmTC_e33ca.dir/CheckSymbolExists.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_e33ca.dir/CheckSymbolExists.c.obj -MF CMakeFiles/cmTC_e33ca.dir/CheckSymbolExists.c.obj.d -o CMakeFiles/cmTC_e33ca.dir/CheckSymbolExists.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-jF3jkH/CheckSymbolExists.c
+        Linking C executable cmTC_e33ca
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e33ca.dir/link.txt --verbose=1
+        /opt/pacbrew/ps4/openorbis/bin/ld.lld -o cmTC_e33ca -m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib    --start-group      /opt/pacbrew/ps4/openorbis/lib/crt1.o /opt/pacbrew/ps4/openorbis/lib/crti.o      CMakeFiles/cmTC_e33ca.dir/CheckSymbolExists.c.obj  -lpthread -lkernel -lc -lclang_rt.builtins-x86_64 -lSceLibcInternal       /opt/pacbrew/ps4/openorbis/lib/crtn.o   --end-group
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-jF3jkH'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "cmake/ConfigureChecks.cmake:156 (check_symbol_exists)"
+      - "CMakeLists.txt:90 (include)"
+    checks:
+      - "Looking for pthread_threadid_np"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YKDLMR"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YKDLMR"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_PTHREAD_THREADID_NP"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YKDLMR'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_22cd7/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_22cd7.dir/build.make CMakeFiles/cmTC_22cd7.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YKDLMR'
+        Building C object CMakeFiles/cmTC_22cd7.dir/CheckSymbolExists.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_22cd7.dir/CheckSymbolExists.c.obj -MF CMakeFiles/cmTC_22cd7.dir/CheckSymbolExists.c.obj.d -o CMakeFiles/cmTC_22cd7.dir/CheckSymbolExists.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YKDLMR/CheckSymbolExists.c
+        /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YKDLMR/CheckSymbolExists.c:8:19: error: use of undeclared identifier 'pthread_threadid_np'
+          return ((int*)(&pthread_threadid_np))[argc];
+                          ^
+        1 error generated.
+        gmake[1]: *** [CMakeFiles/cmTC_22cd7.dir/build.make:79: CMakeFiles/cmTC_22cd7.dir/CheckSymbolExists.c.obj] Error 1
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-YKDLMR'
+        gmake: *** [Makefile:127: cmTC_22cd7/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "CMakeLists.txt:240 (check_include_file)"
+    checks:
+      - "Looking for gssapi/gssapi_krb5.h"
+    directories:
+      source: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-65OwlS"
+      binary: "/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-65OwlS"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "--target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-m elf_x86_64 -pie --eh-frame-hdr    --script /opt/pacbrew/ps4/openorbis/link.x    -L/opt/pacbrew/ps4/openorbis/lib -L/opt/pacbrew/ps4/openorbis/usr/lib"
+      CMAKE_MODULE_PATH: "/opt/pacbrew/ps4/openorbis/cmake;/opt/pacbrew/ps4/openorbis/cmake"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_GSSAPI_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-65OwlS'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a538a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a538a.dir/build.make CMakeFiles/cmTC_a538a.dir/build
+        gmake[1]: Entering directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-65OwlS'
+        Building C object CMakeFiles/cmTC_a538a.dir/CheckIncludeFile.c.obj
+        /opt/pacbrew/ps4/openorbis/bin/clang   --target=x86_64-pc-freebsd12-elf -D__PS4__ -D__OPENORBIS__ -D__ORBIS__ -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE -O2 -fPIC -funwind-tables -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include -I/opt/pacbrew/ps4/openorbis/usr/include -target x86_64-pc-freebsd12-elf    -D__PS4__ -D__OPENORBIS__ -D__ORBIS__    -DPS4 -D__BSD_VISIBLE -D_BSD_SOURCE    -fPIC -funwind-tables    -isysroot /opt/pacbrew/ps4/openorbis -isystem /opt/pacbrew/ps4/openorbis/include    -I/opt/pacbrew/ps4/openorbis/usr/include  -fPIE -MD -MT CMakeFiles/cmTC_a538a.dir/CheckIncludeFile.c.obj -MF CMakeFiles/cmTC_a538a.dir/CheckIncludeFile.c.obj.d -o CMakeFiles/cmTC_a538a.dir/CheckIncludeFile.c.obj -c /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-65OwlS/CheckIncludeFile.c
+        /home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-65OwlS/CheckIncludeFile.c:1:10: fatal error: 'gssapi/gssapi_krb5.h' file not found
+        #include <gssapi/gssapi_krb5.h>
+                 ^~~~~~~~~~~~~~~~~~~~~~
+        1 error generated.
+        gmake[1]: *** [CMakeFiles/cmTC_a538a.dir/build.make:79: CMakeFiles/cmTC_a538a.dir/CheckIncludeFile.c.obj] Error 1
+        gmake[1]: Leaving directory '/home/cyee/ps4projects/libnfs/build-ps4new/CMakeFiles/CMakeScratch/TryCompile-65OwlS'
+        gmake: *** [Makefile:127: cmTC_a538a/fast] Error 2
+        
+      exitCode: 2
+...
