@@ -4587,15 +4587,6 @@ nfs3_pread_async_internal(struct nfs_context *nfs, struct nfsfh *nfsfh,
         READ3args args;
         struct rpc_pdu *pdu;
 
-        if (nfsfh->has_size) {
-                if (offset >= nfsfh->size) {
-                        cb(0, nfs, NULL, private_data);
-                        return 0;
-                }
-                if (count > nfsfh->size - offset) {
-                        count = (size_t)(nfsfh->size - offset);
-                }
-        }
         if (count > nfs_get_readmax(nfs)) {
                 count = nfs_get_readmax(nfs);
         }
@@ -4858,8 +4849,6 @@ nfs3_open_cb(struct rpc_context *rpc, int status, void *command_data,
 		return;
 	}
 
-	nfsfh->size = data->file_size;
-	nfsfh->has_size = data->has_file_size;
 	if (data->continue_int & O_SYNC) {
 		nfsfh->is_sync = 1;
 	}
@@ -4880,15 +4869,11 @@ nfs3_open_cb(struct rpc_context *rpc, int status, void *command_data,
 
 static int
 nfs3_open_continue_internal(struct nfs_context *nfs,
-                            struct nfs_attr *attr,
+                            struct nfs_attr *attr _U_,
                             struct nfs_cb_data *data)
 {
 	int nfsmode = 0;
 	ACCESS3args args;
-	if (attr != NULL) {
-		data->file_size = attr->size;
-		data->has_file_size = 1;
-	}
 
         if ((data->continue_int & (O_CREAT|O_EXCL)) == (O_CREAT|O_EXCL)) {
                 nfs_set_error(nfs, "File allready exist when opening with O_CREAT|O_EXCL");

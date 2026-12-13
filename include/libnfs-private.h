@@ -1232,8 +1232,6 @@ struct nfs_cb_data {
 #endif
        size_t count, org_count;
        uint64_t offset, max_offset, org_offset;
-       uint64_t file_size;
-       int has_file_size;
        char *buffer;
        int not_my_buffer;
        const char *usrbuf;
@@ -1279,8 +1277,6 @@ struct nfsfh {
         int is_readonly;
         int is_dirty;
         uint64_t offset;
-        uint64_t size;
-        int has_size;
 
         /* NFSv4 */
         struct stateid stateid;
