@@ -733,7 +733,7 @@ rpc_connect_sockaddr_async(struct rpc_context *rpc)
 
 	assert(rpc->magic == RPC_CONTEXT_MAGIC);
 
-	switch (s->ss_family) {
+	switch (rpc->s_family) {
 	case AF_INET:
 		socksize = sizeof(struct sockaddr_in);
 		rpc->fd = create_socket(AF_INET, SOCK_STREAM, IPPROTO_TCP);
@@ -763,7 +763,7 @@ rpc_connect_sockaddr_async(struct rpc_context *rpc)
 #endif
 		break;
 	default:
-		rpc_set_error(rpc, "Can not handle AF_FAMILY:%d", s->ss_family);
+		rpc_set_error(rpc, "Can not handle AF_FAMILY:%d", rpc->s_family);
 		return -1;
 	}
 
@@ -830,7 +830,7 @@ rpc_connect_sockaddr_async(struct rpc_context *rpc)
 			if (!getservbyport(port, "tcp")) {
 				memset(&ss, 0, sizeof(ss));
 
-				switch (s->ss_family) {
+				switch (rpc->s_family) {
 				case AF_INET:
 					sin->sin_port = port;
 					sin->sin_family = AF_INET;
@@ -890,6 +890,7 @@ rpc_set_sockaddr(struct rpc_context *rpc, const char *server, int port)
 		return -1;
  	}
 
+	rpc->s_family = ai->ai_family;
 	switch (ai->ai_family) {
 	case AF_INET:
 		((struct sockaddr_in *)&rpc->s)->sin_family = ai->ai_family;

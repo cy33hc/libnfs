@@ -122,6 +122,7 @@ enum input_state {
 struct rpc_context {
 	uint32_t magic;
 	int fd;
+	int s_family; /* explicit family; PS4 sockaddr_storage has no ss_len */
 	int old_fd;
 	int is_connected;
 	int is_nonblocking;

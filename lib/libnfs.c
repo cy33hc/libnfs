@@ -741,7 +741,7 @@ rpc_connect_program_3_cb(struct rpc_context *rpc, int status,
 		return;
 	}
 
-	switch (rpc->s.ss_family) {
+	switch (rpc->s_family) {
 	case AF_INET:
 		rpc_port = *(uint32_t *)(void *)command_data;
 		break;
@@ -797,7 +797,7 @@ rpc_connect_program_2_cb(struct rpc_context *rpc, int status,
 		return;
 	}
 
-	switch (rpc->s.ss_family) {
+	switch (rpc->s_family) {
 	case AF_INET:
 		if (rpc_pmap2_getport_async(rpc, data->program, data->version,
                                             IPPROTO_TCP,
@@ -842,7 +842,7 @@ rpc_connect_program_1_cb(struct rpc_context *rpc, int status,
 		return;
 	}
 
-	switch (rpc->s.ss_family) {
+	switch (rpc->s_family) {
 	case AF_INET:
 		if (rpc_pmap2_null_async(rpc, rpc_connect_program_2_cb,
                                          data) != 0) {
